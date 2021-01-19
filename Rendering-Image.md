@@ -1,7 +1,8 @@
 # Rendering Image 
-* ### 커스텀 카메라 구현 후, 이미지 렌더링 작업 처리
+* ### 커스텀 카메라 구현 후, 이미지 렌더링 작업 처리    
 
    
+
     > ## Custom Camera
     * **AVCapturePhotoCaptureDelegate**로 커스텀 카메라 구현
 
