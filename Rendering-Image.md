@@ -1,4 +1,4 @@
-# Rendering Image
+# Rendering Image 
 * ### 커스텀 카메라 구현 후, 이미지 렌더링 작업 처리
 
    
@@ -42,7 +42,6 @@
              - 단일 사진 캡쳐 요청에 사용할 기능 및 설정의 사양을 정의하는 object
           ```swift
           let settings = AVCapturePhotoSettings(format: [AVVideoCodecKey: AVVideoCodecType.jpeg])  
-
-
+          ```
 
     > ## Image Rendering 
