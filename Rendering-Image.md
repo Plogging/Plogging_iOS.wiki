@@ -51,3 +51,7 @@
          * PloggingInfoViewCreater에서 targetVeiw를 받아 baseView에 addSubView()하고, 이미지화 시켜주는 객체
      * PloggingInfoViewCreater
          * PloggingResultImageMaker의 targetVeiw를 생성하는 객체
+
+
+## reference
+[AVCapturePhotoCaptureDelegate(https://developer.apple.com/documentation/avfoundation/avcapturephotocapturedelegate)](https://developer.apple.com/documentation/avfoundation/avcapturephotocapturedelegate)
