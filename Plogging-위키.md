@@ -1,4 +1,5 @@
-# Plogging 위키
+# Plogging
+
 
 ## 소영👩‍💻
 - [이미지 렌더링](https://github.com/Plogging/Plogging_iOS/wiki/Rendering-Image)
